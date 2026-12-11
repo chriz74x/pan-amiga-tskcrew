@@ -1,6 +1,6 @@
 # Pan — The Softkiller Crew (1988)
 
-[Run in your browser](https://chriz74x.github.io/pan-amiga-tskcrew/)
+[Run the demo in your browser](https://chriz74x.github.io/pan-amiga-tskcrew/)
 
 ![Pan](screenshot.png)
 
